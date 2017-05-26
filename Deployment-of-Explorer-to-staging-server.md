@@ -11,6 +11,14 @@ cd ~/devops-86-deploy-staging-explorer/scripts/
 ./deploy-explorer-linux.sh e87276f9d794029cc77ddaddd05c4c570989cc67
 ```
 
+### How to update to latest dependencies of `cardano-sl`
+
+1. Login to `cardano-deployer` as described above ⬆️ .
+2. `cd ~/devops-86-deploy-staging-explorer/pkg`
+3. Open `generate.sh` to update dependencies
+3. Execute `generate.sh`
+1. Deploy `cardano-deployer` as described above ⬆️ .
+
 # Describe how to dump Explorer logs from staging step by step.
 
 1. We login to the `cardano-deployer`.
