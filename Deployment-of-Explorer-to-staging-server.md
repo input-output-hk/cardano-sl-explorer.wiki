@@ -37,7 +37,11 @@ scp staging@35.156.156.28:/home/staging/devops-86-deploy-staging-explorer/explor
 1. Run it.
 2. Check logs. `socket-io-.log` should be in your root `cardano-sl-explorer`, and the node log should be in `cardano-sl/logs/...`.
 
-# How can we add logs for frontend step by step.
+# How can we add `socket.io` logs for frontend step by step.
 
-Run the page. Open the developers console. If you want to have a more detailed view of the actions, call `localStorage.debug = '*';`.
+1. Open any page of Explorer in your browser. 
+2. Open the developers console. 
+3. To enable logs call `localStorage.debug = '*';` from console. 
+To disable logs call `localStorage.debug = false;` 
+(see https://socket.io/docs/logging-and-debugging/)
 
