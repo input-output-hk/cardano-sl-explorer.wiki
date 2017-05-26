@@ -1,4 +1,4 @@
-# Describe how to deploy Explorer to staging step by step.
+# How to deploy Explorer to staging
 
 1. We login to the `cardano-deployer`.
 2. We go to the scripts folder.
@@ -19,7 +19,7 @@ cd ~/devops-86-deploy-staging-explorer/scripts/
 3. Execute `generate.sh`
 1. Deploy `cardano-deployer` as described [above](#describe-how-to-deploy-explorer-to-staging-step-by-step).
 
-# Describe how to dump Explorer logs from staging step by step.
+# How to dump Explorer logs from staging
 
 1. We login to the `cardano-deployer`.
 2. From `cardano-deployer` we need to ssh into the `sl-explorer` machine where `explorer` is deployed. Right, it's not deployed on `cardano-deployer`.
@@ -40,12 +40,12 @@ exit
 scp staging@35.156.156.28:/home/staging/devops-86-deploy-staging-explorer/explorer-node.log /home/ksaric/Downloads/explorer-node.log
 ```
 
-# Describe how to dump Explorer logs from localhost step by step.
+# How to dump Explorer logs from localhost
 
 1. Run it.
 2. Check logs. `socket-io-.log` should be in your root `cardano-sl-explorer`, and the node log should be in `cardano-sl/logs/...`.
 
-# How can we add `socket.io` logs for frontend step by step.
+# How to log `socket.io` by frontend
 
 1. Open any page of Explorer in your browser. 
 2. Open the developers console. 
